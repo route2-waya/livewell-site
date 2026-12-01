@@ -1,0 +1,4 @@
+:root { color-scheme: light dark; --accent: #2e7d4f; }
+body { font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.8; max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.2rem; margin-top: 2em; border-bottom: 1px solid #8884; }
+a { color: var(--accent); } .note { font-size: .9rem; opacity: .8; }
